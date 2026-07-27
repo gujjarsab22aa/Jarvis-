@@ -1,0 +1,13 @@
+# Python requirements for backend and core
+
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+pydantic
+sqlalchemy
+aiofiles
+python-multipart
+pytesseract
+Pillow
+python-dotenv
